@@ -1,0 +1,22 @@
+# 数据库与运行数据
+*.db
+league.db
+bot.db
+
+# 密钥与配置
+config.json
+admin_password.txt
+*.secret
+.env
+
+# 本地缓存与上传
+icons/
+bases/
+__pycache__/
+*.pyc
+*.bak
+*.bak-*
+
+# 备份
+*.zip
+backup/
