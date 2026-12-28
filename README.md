@@ -7,6 +7,7 @@
 ## ✨ 功能清单
 
 ### 网站
+
 - **多部落管理**：联盟下任意多个部落，部落资料卡（等级 / 标签 / 联赛段位 / 首领 / 都城进度等，盟主和首领可编辑）
 - **一人多部落任职**：同一账号可同时属于多个部落、在不同部落担任不同职位
 - **五级权限**：联盟盟主 > 首领 > 副首领 > 长老 > 成员，职位由盟主统一分配；权限按所在部落判定
@@ -123,8 +124,14 @@ AI 聊天用 DeepSeek：在 [platform.deepseek.com](https://platform.deepseek.co
 
 ## 🖼 截图
 
-<!-- 部署后把网站截图放 docs/ 并在此引用 -->
-_（截图待补充：首页 / 村庄面板 / 流派详情 / 阵型库）_
+<img width="1280" height="658" alt="image" src="https://github.com/user-attachments/assets/a4a03da1-5fd6-4b6a-90d6-659483c21c81" />
+<img width="1263" height="661" alt="image" src="https://github.com/user-attachments/assets/d8ed65d7-b203-4137-99cc-14081ec03976" />
+<img width="1273" height="655" alt="image" src="https://github.com/user-attachments/assets/e88269b2-7a0c-46c5-9e53-c5e3065cc889" />
+<img width="1271" height="668" alt="image" src="https://github.com/user-attachments/assets/1a6a1cfb-d216-4706-a93e-47a795e5837e" />
+<img width="2560" height="1327" alt="image" src="https://github.com/user-attachments/assets/7d54db53-c02f-4b2f-9486-b146a6a977dd" />
+
+
+
 
 ## ⚠️ 注意事项
 
